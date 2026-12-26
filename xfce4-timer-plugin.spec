@@ -1,12 +1,12 @@
 Summary:	Xfce panel timer plugin
 Summary(pl.UTF-8):	Wtyczka panelu Xfce odliczająca czas
 Name:		xfce4-timer-plugin
-Version:	1.8.0
+Version:	1.8.1
 Release:	1
 License:	GPL
 Group:		X11/Applications
 Source0:	https://archive.xfce.org/src/panel-plugins/xfce4-timer-plugin/1.8/%{name}-%{version}.tar.xz
-# Source0-md5:	c7256a024f279590fe0fc05adb52eef0
+# Source0-md5:	e7665c306d80449aa14e15e7a162d563
 URL:		https://goodies.xfce.org/projects/panel-plugins/xfce4-timer-plugin
 BuildRequires:	glib2-devel >= 1:2.50.0
 BuildRequires:	gtk+3-devel >= 3.22.0
@@ -57,7 +57,7 @@ rm -rf $RPM_BUILD_ROOT
 %files -f %{name}.lang
 %defattr(644,root,root,755)
 %doc AUTHORS NEWS README.md
-%attr(755,root,root) %{_libdir}/xfce4/panel/plugins/libxfcetimer.so
+%{_libdir}/xfce4/panel/plugins/libxfcetimer.so
 %{_iconsdir}/hicolor/*x*/apps/xfce4-timer-plugin.png
 %{_iconsdir}/hicolor/scalable/apps/xfce4-timer-plugin.svg
 %{_datadir}/xfce4/panel/plugins/xfce4-timer-plugin.desktop
